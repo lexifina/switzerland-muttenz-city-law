@@ -1,0 +1,21 @@
+{
+ "corpus": "ch/basel-landschaft/muttenz/acts",
+ "path": "switzerland/basel-landschaft/muttenz/acts",
+ "acts": 102,
+ "future_branch": "zukunft",
+ "publisher": "Gemeinde Muttenz, SRS (muttenz.tlex.ch)",
+ "name": "Muttenz (city)",
+ "code": "CH-BL-MUTTENZ",
+ "language": "de",
+ "coverage": "102 acts, 104 dated versions from 1998-01-01 to 2026-08-01",
+ "history": "in-force",
+ "history_from": "1998-01-01",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Gemeinde Muttenz, SRS (muttenz.tlex.ch).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
