@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:28:52Z",
+ "generated": "2026-12-08T06:32:50Z",
  "latest": {
   "lexwork-muttenz-city|switzerland/basel-landschaft/muttenz/acts": {
    "attempt": 1,
@@ -23,11 +23,11 @@
     "repo": 102,
     "source_in_scope": 102
    },
-   "check_id": "ch-lexwork-muttenz-city-20261207T054638Z",
+   "check_id": "ch-lexwork-muttenz-city-20261208T054923Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/muttenz/acts",
    "error": null,
-   "finished": "2026-12-07T05:47:07Z",
+   "finished": "2026-12-08T05:49:50Z",
    "flags": [],
    "gap": 0,
    "note": "muttenz.tlex.ch: index of 102 acts (102 in force); held 102; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 15 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
@@ -47,7 +47,7 @@
    },
    "snapshot": "102 entries, 102 in force (muttenz.tlex.ch)",
    "source": "lexwork-muttenz-city",
-   "started": "2026-12-07T05:46:38Z",
+   "started": "2026-12-08T05:49:23Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 15,
-    "versions_checked": 15,
+    "versions_checked": 17,
     "versions_differ": 0
    }
   }
