@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:10:21Z",
+ "generated": "2026-12-20T16:53:34Z",
  "latest": {
   "lexwork-muttenz-city|switzerland/basel-landschaft/muttenz/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-muttenz-city-20261219T150631Z",
+   "check_id": "ch-lexwork-muttenz-city-20261220T165033Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/muttenz/acts",
    "error": "RuntimeError: switzerland-muttenz-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:06:33Z",
+   "finished": "2026-12-20T16:50:35Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-muttenz-city",
-   "started": "2026-12-19T15:06:31Z",
+   "started": "2026-12-20T16:50:33Z",
    "unexplained": 0,
    "verify": null
   }
