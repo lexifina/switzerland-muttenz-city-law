@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Muttenz only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Muttenz: systematic collection (muttenz.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:24 UTC, Muttenz: systematic collection (muttenz.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-muttenz-city-20261226t212433z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-muttenz-city-20261223t080913z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-muttenz-city-20261223t051951z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-muttenz-city-20261222t150654z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-muttenz-city-20261222t140932z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-muttenz-city-20261222t130911z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,9 +125,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:40](checks/2026-11.md#ch-lexwork-muttenz-city-20261129t054049z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:48](checks/2026-11.md#ch-lexwork-muttenz-city-20261128t054833z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:50](checks/2026-11.md#ch-lexwork-muttenz-city-20261127t055058z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:48](checks/2026-11.md#ch-lexwork-muttenz-city-20261126t054857z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:03](checks/2026-11.md#ch-lexwork-muttenz-city-20261125t060353z) | lexwork-muttenz-city | 25 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 12:10](checks/2026-11.md#ch-lexwork-muttenz-city-20261124t121003z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
