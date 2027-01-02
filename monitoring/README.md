@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Muttenz: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:06 UTC, Muttenz: Systematische Sammlung (muttenz.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 15:06 UTC, Muttenz: Systematische Sammlung (muttenz.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,24 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t150639z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t140643z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t130631z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t120818z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t110615z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t100617z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t080734z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-muttenz-city-20270102t050016z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t140805z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t130704z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t120701z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t110701z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t100701z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t090704z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t080702z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-muttenz-city-20270101t051922z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-muttenz-city-20261231t110902z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:16](checks/2026-12.md#ch-lexwork-muttenz-city-20261231t051636z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-muttenz-city-20261229t150635z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-muttenz-city-20261229t140650z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-muttenz-city-20261229t130649z) | lexwork-muttenz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -126,10 +144,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-06 05:52](checks/2026-12.md#ch-lexwork-muttenz-city-20261206t055235z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-05 05:43](checks/2026-12.md#ch-lexwork-muttenz-city-20261205t054313z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-04 05:45](checks/2026-12.md#ch-lexwork-muttenz-city-20261204t054543z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-12-03 05:44](checks/2026-12.md#ch-lexwork-muttenz-city-20261203t054430z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-12-02 05:40](checks/2026-12.md#ch-lexwork-muttenz-city-20261202t054042z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-12-01 05:50](checks/2026-12.md#ch-lexwork-muttenz-city-20261201t055040z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-30 05:44](checks/2026-11.md#ch-lexwork-muttenz-city-20261130t054445z) | lexwork-muttenz-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 
